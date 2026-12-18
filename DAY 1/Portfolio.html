@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shakthi Subbulakshmi | Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0b1120;
+    color: white;
+}
+
+header {
+    background: #111c33;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+}
+
+.logo {
+    color: #38d9a9;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+nav a:hover {
+    color: #38d9a9;
+}
+
+section {
+    padding: 80px 10%;
+}
+
+.home {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.home h1 {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.home h1 span {
+    color: #38d9a9;
+}
+
+.home p {
+    font-size: 19px;
+    color: #cbd5e1;
+    line-height: 1.7;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    background: #38d9a9;
+    color: #07111e;
+    padding: 12px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    width: fit-content;
+}
+
+h2 {
+    color: #38d9a9;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.content {
+    background: #152238;
+    padding: 25px;
+    border-radius: 12px;
+    line-height: 1.8;
+}
+
+.skills, .projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 18px;
+}
+
+.card {
+    background: #152238;
+    padding: 22px;
+    border-radius: 12px;
+    border: 1px solid #263852;
+}
+
+.card h3 {
+    color: #38d9a9;
+    margin-bottom: 12px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #111c33;
+    color: #cbd5e1;
+}
+
+@media(max-width: 650px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 7px;
+        display: inline-block;
+    }
+
+    .home h1 {
+        font-size: 32px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">SHAKTHI.</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="home" id="home">
+    <h1>Hello, I'm <span>Shakthi Subbulakshmi</span></h1>
+    <p>Computer Science Student | Web Development Enthusiast</p>
+    <p>Passionate about technology, creativity and building innovative solutions.</p>
+    <a href="#about" class="btn">Explore My Portfolio</a>
+</section>
+
+<section id="about">
+    <h2>About Me</h2>
+    <div class="content">
+        I am Shakthi Subbulakshmi M S, a Computer Science and
+        Business Systems student. I am interested in programming,
+        web development and emerging technologies.
+        I enjoy learning new skills, solving problems and
+        developing creative projects.
+    </div>
+</section>
+
+<section id="education">
+    <h2>Education</h2>
+    <div class="content">
+        <h3>B.Tech – Computer Science and Business Systems</h3>
+        <p>Ramco Institute of Technology</p>
+        <p>Currently Pursuing 2nd Year</p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2>My Skills</h2>
+    <div class="skills">
+        <div class="card"><h3>HTML</h3><p>Web Structure</p></div>
+        <div class="card"><h3>CSS</h3><p>Web Designing</p></div>
+        <div class="card"><h3>JavaScript</h3><p>Interactive Websites</p></div>
+        <div class="card"><h3>Java</h3><p>Programming</p></div>
+        <div class="card"><h3>C++</h3><p>Problem Solving</p></div>
+        <div class="card"><h3>SQL</h3><p>Database Management</p></div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>My Projects</h2>
+    <div class="projects">
+        <div class="card">
+            <h3>Skill Barter</h3>
+            <p>An online platform where students and professionals
+            can exchange skills and learn from each other.</p>
+        </div>
+
+        <div class="card">
+            <h3>Student Management System</h3>
+            <p>A web-based application designed to manage
+            student information efficiently.</p>
+        </div>
+
+        <div class="card">
+            <h3>AI Voice Assistant</h3>
+            <p>An AI-based voice assistant concept that
+            helps users interact using voice commands.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+    <div class="content">
+        <p>Email: your-email@example.com</p>
+        <p>LinkedIn: Add your LinkedIn profile link</p>
+        <p>GitHub: Add your GitHub profile link</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Shakthi Subbulakshmi M S | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
